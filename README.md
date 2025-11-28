@@ -1,92 +1,109 @@
-# 👨🏻‍💻Customer Behavior Data Analyst Portfolio Project
-This project represents a complete, industry standard, end-to-end data analytics workflow, designed to mirror the real responsibilities of professional analysts in modern business environments. The project encompasses all critical stages of data analysis, from data preparation and modeling to insight generation, visualization, and reporting.
 
-This project is perfect for:
-- 📊 Data Analyst aspirants who want to build a strong **Portfolio Project** for interviews and LinkedIn
-- 📚 Anyone learning Python, SQL, and Power BI
-- 💼 Professionals preparing for interviews in Data Analytics, Data Science or Product Analytics roles
+---
 
-# **🎥 Watch this [YouTube video](https://www.youtube.com/watch?v=5PrZvPeUw60&list=PLAx-M6Di0SisFJ1rv5M_FRHUlGA5rtUf_&index=3) to implement the full project from scratch:**  
-[![Advanced Data Analysis Portfolio Project using Retail Customer Data](https://github.com/user-attachments/assets/abbb6371-a0b2-4bec-a304-7c7da98658b6)](https://www.youtube.com/watch?v=x8dfQkKTyP0&list=PLAx-M6Di0SisFJ1rv5M_FRHUlGA5rtUf_&index=2)
-🔗 *Link to Video:* [Watch on Youtube](https://www.youtube.com/watch?v=5PrZvPeUw60&list=PLAx-M6Di0SisFJ1rv5M_FRHUlGA5rtUf_&index=3)
+## 🎯 Objectives
+- Understand **churn behavior** using interactive reports  
+- Identify patterns in **demographics, contract types, and payment behavior**  
+- Help business leaders design **retention strategies**  
+- Provide a **clean, easy-to-use Power BI dashboard** for storytelling  
+
+---
+
+## 📌 Key Features
+### **1. KPI Summary Cards**
+- Total Customers  
+- Total Churn  
+- Churn Rate (%)  
+- Average Tenure  
+- Avg. Monthly Charge  
+
+### **2. Customer Demographics Analysis**
+- Gender distribution  
+- Senior citizen insights  
+- Dependents & partners  
+- Age & tenure segmentation  
+
+### **3. Churn Behavior Analytics**
+- Churn by contract type (Month-to-month, One-year, Two-year)  
+- Churn by payment method  
+- Churn by service usage (Fiber optic, Online security, Streaming services, etc.)  
+- Monthly charges vs churn correlation  
+
+### **4. Service Usage Patterns**
+- Internet service categories  
+- Value-added services impact  
+- Retention-risk segments  
+
+### **5. Interactive Elements**
+- Slicers for gender, contract, tenure, payment method, services  
+- Drill-through pages  
+- Hover-over tooltips  
+- Dynamic filters  
+
+---
+
+## 🧩 Tools & Technologies Used
+- **Power BI Desktop**  
+- **Power Query (ETL)**  
+- **DAX for calculated KPIs**  
+- **Excel / CSV Dataset**  
+
+---
+
+## 🖼️ Screenshots
+
+> Upload your screenshots inside a folder named **/screenshots**.  
+> Use these sample image names for consistency.
+
+### **Dashboard Home Page**
+![Home Page](screenshots/home_page.png)
+
+### **Churn Analysis Page**
+![Churn Analysis](screenshots/churn_analysis.png)
+
+### **Demographics Analysis**
+![Demographics](screenshots/demographics_page.png)
+
+### **Service Usage Insights**
+![Service Usage](screenshots/service_usage.png)
+
+---
+
+## 📥 How to Use
+
+1. Download the **`.pbix` file** from this repository  
+2. Open in **Power BI Desktop**  
+3. Ensure dataset path is correct  
+4. Refresh data if needed  
+5. Explore dashboard pages & slicers  
+
+---
+
+## 📊 Insights Gained from This Dashboard
+- Customers with **month-to-month contracts** churn the most  
+- Higher churn among customers using **fiber optic internet**  
+- Customers with **high monthly charges** show increased churn probability  
+- **Electronic check payments** show a significantly higher churn rate  
+- Long-tenure customers are less likely to churn  
+
+---
+
+## 🚀 Future Enhancements
+- Integrate predictive modeling (ML-powered churn prediction)  
+- Add retention strategy recommendations  
+- Include customer segmentation clustering  
+
+---
+
+## 👤 Author
+**Rutuja**  
+Power BI | Data Analytics | Business Insights  
+
+If you like this project, feel free to ⭐ the repository!
 
 
-## 📌 Project Overview
-The goal of this project is to simulate a corporate-grade end-to-end data analytics workflow, demonstrating the ability to translate raw data into strategic business intelligence by:
-
-✅ Data Preparation,Modeling & Exploratory Data Analysis (Python): Clean and transform the raw dataset for analysis.
-
-✅ Data Analysis (SQL): Simulate business transactions, and run queries to extract insights on customer segments, loyalty, and purchase drivers.
-
-✅ Visualization & Insights (Power BI): Build an interactive dashboard that highlights key patterns and trends, enabling stakeholders to make data-driven decisions.
-
-✅ Report and Presentation: Write a clear project report summarizing your key findings and business recommendations. Prepare a presentation that visually communicates insights and actionable recommendations to stakeholders.
-
-![Project Workflow](https://github.com/user-attachments/assets/8bbd5dc9-eb6c-40c1-8f19-c08b4107f654)
-
-## 🛠️ How to Use This Project
-
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/amlanmohanty1/customer-trends-data-analysis-SQL-Python-PowerBI.git
-   cd customer-trends-data-analysis-SQL-Python-PowerBI
-   ```
-2. **Open Customer_Shopping_Behavior_Analysis.ipynb notebook**
-
-    This file contains:
-
-      - Data Import
-
-      - Data exploration
-
-      - Data cleaning
-
-      - Connection to SQL Database
   
-3. **Load the data from Python notebook into MySQL/PostgreSQL/MS SQL Server**
-
-      - Create a database in SQL
-
-      - Run Python code to load data into SQL database
-  
-      - Open **customer_behavior_sql_queries.sql**
-  
-      - Answer Business Questions using SQL Queries 
-      
-4. **Connect the SQL Database to Power BI**
-
-      - Open **customer_behavior_dashboard.pbix**
-   
-      - Create interactive dashboard in Power BI
-  
-6. **Create Project Report and Presentation**
-
-      - Create project report
-   
-      - Build presentation deck using Gamma AI
-  
-7. **Follow along with the YouTube video for full walkthrough. 👨‍💼**
 
 
-## 📜 License
-
-MIT — feel free to fork, star, and use in your portfolio.
-
-## 👨‍💻 About the Author
-Hey, I’m Amlan Mohanty, a Data Analyst & Content Creator.
-I break down complex data topics into simple, practical content that actually helps you land a job.
-
- ### 🚀 Stay Connected & Join my Data Community
-If you enjoyed this project and want to keep learning and growing as a data analyst, let’s stay in touch! I regularly share content around SQL, data analytics, portfolio projects, job tips, and more.
-
-🎥 YouTube: [Amlan Mohanty](https://www.youtube.com/@amlanmohanty1)
-- Beginner-friendly tutorials, real-world projects, job and career advice
-
-📺 Instagram: [datacareerschool](https://www.instagram.com/datacareerschool/)
-- Quick SQL tips, data memes, and behind-the-scenes content
-
-💼 LinkedIn: [Amlan Mohanty](https://www.linkedin.com/in/amlanmohanty1/)
-- Let’s connect professionally and grow your data career
 
 
-## 💡 Thanks for checking out the project! Your support means a lot! Feel free to star ⭐ this repo or share it with someone learning Data Analytics.🚀
